@@ -62,21 +62,21 @@ User is browsing search results or static lists of available courses that contai
 
 authenticate (returns reference to student)
 
-find student
-create new student
-update student
+1. find student
+1. create new student
+1. update student
 
-get class info, including course and status
-for a course, get class dates and times
+1. get class info, including course and status
+1. for a course, get class dates and times
 
-find registration
-create new registration
-get registrations for a student
-get registration by id
+1. find registration
+1. create new registration
+1. get registrations for a student
+1. get registration by id
 
-create payment (for a registration)
+1. create payment (for a registration)
 
-get discount by code
-get discounts for class
+1. get discount by code
+1. get discounts for class
 
 
