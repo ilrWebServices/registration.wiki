@@ -58,9 +58,9 @@ User is browsing search results or static lists of available courses that contai
 
 
 
-##Possible API verbs
+## Possible API verbs
 
-authenticate (returns reference to student)
+1. authenticate (returns reference to student)
 
 1. find student
 1. create new student
