@@ -1,4 +1,4 @@
-# Initial brain Dump
+# Initial Brain Dump
 ## Definitions
 LRS - Legacy Registration System, curently in use. ColdFusion app. Pulls course/class data from Salesforce. Registrations are entered into Salesforce manually.
 SDC - Decomissioned course/student management system which has been replaced by Salesforce.
